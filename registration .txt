@@ -1,0 +1,97 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+  <title>PT-FORM-REG</title>
+  <style>
+    body {
+      background-image: url("https://i.ibb.co/1tB5ST0c/IMG-4441.jpg");
+      background-size: cover; 
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    h1 {
+      color: gold;
+      text-align: center;
+    }
+    form {
+      margin-left: 50px;
+    }
+    label {
+      display: inline-block;
+      width: 120px;
+    }
+    input[type="submit"] {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background: gold;
+      color: black;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background: orange;
+    }
+  </style>
+</head>
+
+<body>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <h1>REGISTRATION FORM</h1>
+
+  <form>
+    <p><label>Last Name:</label> <input type="text"></p>
+    <p><label>First Name:</label> <input type="text"></p>
+    <p><label>Middle Initial:</label> <input type="text" size="10"></p>
+    <p><label>Address:</label> <input type="text" size="40"></p>
+    <p><label>Birthdate:</label><input type="text" size="10">
+     <p><label>Birth place:</label><input type="text" size="10"></p>
+
+    <p><label>Status:</label>
+      <input type="radio" name="status"> Single
+      <input type="radio" name="status"> Married
+      <input type="radio" name="status"> Divorce
+    </p>
+
+    <p><label>Gender:</label>
+      <input type="radio" name="gender"> Male
+      <input type="radio" name="gender"> Female
+    </p>
+
+    <p><label>Skills:</label><br>
+      <input type="checkbox"> Electric Guitar
+      <input type="checkbox"> Drum
+      <input type="checkbox"> Bass <br>
+      <input type="checkbox"> Piano
+      <input type="checkbox"> Vocalist
+      <input type="checkbox"> Acoustic Guitar
+    </p>
+
+    <p><label>School:</label><br>
+      Elem: <input type="text" size="20"> <br>Year Graduated: <input type="text" size="5"><br><br>
+      JHS: <input type="text" size="20"><br> Year Graduated: <input type="text" size="5"><br><br>
+      SHS: <input type="text" size="20"><br> Year Graduated: <input type="text" size="5">
+    </p>
+
+    <center><input type="submit" value="Submit"></center>
+  </form>
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <hr>
+</body>
+</html>
